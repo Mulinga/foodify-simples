@@ -48,3 +48,5 @@ jobs:
             README.txt
 
 # First deployment trigger after configuring repository secrets.
+
+# Redeploy after correcting the FTP account document-root directory.
